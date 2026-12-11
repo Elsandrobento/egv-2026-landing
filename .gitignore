@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+deploy-hostinger.zip
+Referencia Stich/
+EGV 2026*
+FB_IMG_*
+GIGANTES VISIONÁRIOS_*
